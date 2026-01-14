@@ -1,0 +1,9 @@
+2026-01-14 10:57:37,645 - TestLogger - DEBUG - This is a DEBUG message
+2026-01-14 10:57:37,645 - TestLogger - INFO - This is an INFO message
+2026-01-14 10:57:37,645 - TestLogger - WARNING - This is a WARNING message
+2026-01-14 10:57:37,645 - TestLogger - ERROR - This is an ERROR message
+2026-01-14 10:58:36,448 - ArithmeticApp - DEBUG - Adding 10 + 15 = 25
+2026-01-14 10:58:36,448 - ArithmeticApp - DEBUG - Substracting 15 - 10 = 5
+2026-01-14 10:58:36,448 - ArithmeticApp - DEBUG - Multiplying 10 * 20 = 200
+2026-01-14 10:58:36,448 - ArithmeticApp - DEBUG - Dividing 10 / 2 = 5.0
+2026-01-14 10:58:36,448 - ArithmeticApp - ERROR - Division by zero error
